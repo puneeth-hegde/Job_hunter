@@ -1,0 +1,20 @@
+# Core framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# Database — async SQLAlchemy + aiosqlite driver
+# aiosqlite is REQUIRED for SQLAlchemy async with SQLite
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+
+# HTTP client — async
+httpx==0.27.0
+
+# Data validation
+pydantic==2.7.0
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Utilities
+aiofiles==23.2.1
